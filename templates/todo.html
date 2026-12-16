@@ -59,8 +59,8 @@
         {% endif %}
 
         <form id="todo-form" action="/submittodoitem" method="POST">
-            <label for="item-name">Item Name</label>
-            <input type="text" id="item-name" name="itemName" placeholder="e.g. Finish assignment" value="{{ formdata.get('itemName', '') if formdata else '' }}" required>
+            <label for="item-id">Item ID</label>
+            <input type="text" id="item-id" name="itemId" placeholder="Enter item ID" value="{{ formdata.get('itemId', '') if formdata else '' }}" required>
 
             <label for="item-description">Item Description</label>
             <textarea id="item-description" name="itemDescription" placeholder="Add details about this item" required>{{ formdata.get('itemDescription', '') if formdata else '' }}</textarea>
