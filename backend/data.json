@@ -1,3 +1,4 @@
 [
-    {"id": 1, "username": "sample"}
+    {"id": 1, "username": "sample"},
+    {"id": 2, "username": "sample2"}
 ]
